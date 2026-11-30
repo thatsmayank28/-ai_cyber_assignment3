@@ -1,10 +1,4 @@
 # Lab 3 – Classifying Cyber Activity Using a Simple Neural Network
-
-**Course:** ENSP355 – AI in Cyber Security | **Lab Manual 2026-27**
-**Institution:** K.R. Mangalam University, School of Engineering & Technology
-**Course Outcome:** CO4 | **Bloom's Level:** L2 Understand / L3 Apply | **Marks:** 50
-**Platform:** Google Colab / Python 3
-
 ---
 
 ## Overview
